@@ -1,9 +1,26 @@
-# Visual Studio
+# Visual Studio / Rider
 .vs/
+.idea/
 *.suo
 *.user
 *.userosscache
 *.sln.docstates
 
-# Visual Studio cache/options directory
-.vs/
+# Build output
+[Oo]bj/
+**/[Bb]in/**/*.exe
+**/[Bb]in/**/*.dll
+**/[Bb]in/**/*.pdb
+**/[Bb]in/**/*.config
+**/[Bb]in/**/*.manifest
+**/[Bb]in/**/*.json
+**/[Bb]in/**/*.mdf
+**/[Bb]in/**/*.ldf
+# Text files and pictures in bin/Debug stay: the programs read them from there
+
+# Code::Blocks
+*.depend
+*.layout
+
+# Word temporary files
+~$*
